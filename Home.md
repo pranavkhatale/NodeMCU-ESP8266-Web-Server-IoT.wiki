@@ -6,7 +6,7 @@
 
 * ## Prepare the Arduino IDE
 1. Download and [install the Arduino IDE](https://www.arduino.cc/en/Main/Software) on your operating system (some older versions won’t work).
-2. Then, you need to install the ESP8266 add-on for the Arduino IDE. For that, go to **File > Preferences**.
+2. Install the ESP8266 add-on for the Arduino IDE. Go to **File > Preferences**.
 3. Enter `http://arduino.esp8266.com/stable/package_esp8266com_index.json` into the **“Additional Board Manager URLs”** field as shown in the figure below. Then, click the **“OK”** button.
 
 ![](https://github.com/pranavkhatale/NodeMCU-ESP8266-Web-Server/blob/master/Images%20included%20in%20read.md/2.esp8266-arduino-ide-preferences.png)
@@ -15,14 +15,11 @@
 
 ![](https://github.com/pranavkhatale/NodeMCU-ESP8266-Web-Server/blob/master/Images%20included%20in%20read.md/3.Arduino-IDE-boards-manager.png)
 
-5. Scroll down, select the ESP8266 board menu and install **“esp8266 by ESP8266 Community”**, as shown in the figure below.
+5. Scroll down, select the ESP8266 Board menu and Install **“esp8266 by ESP8266 Community”**, as shown in the figure below.
 
 ![](https://github.com/pranavkhatale/NodeMCU-ESP8266-Web-Server/blob/master/Images%20included%20in%20read.md/4.installing-esp-board.png)
 
 6. Go to **Tools > Board** and choose your ESP8266 board. Then, re-open your Arduino IDE.
-
-* ## Code
-Open the included code in this repository, _NodeMCU_ESP8266_Web_Server.ino_ in your Arduino IDE, but don’t upload it yet. You need to make some changes to make it work for you.
 
 ```C++
 /*********
@@ -182,7 +179,8 @@ void loop(){
 ```
 
 You need to modify the following two variables with your network credentials so that your ESP8266 can establish a connection with your router.
-```Arduino
+
+```C++
 // Replace with your network credentials
 const char* ssid = "";
 const char* password = "";
@@ -200,11 +198,12 @@ Then, click the Upload button in the Arduino IDE and wait a few seconds until yo
 * ## Schematics
 To build the circuit for this tutorial you need the following electronic components:
 **Parts required:**
-* ESP8266 12-E – read Best ESP8266 Wi-Fi Development Boards
+* ESP8266 12-E
 * 2x LEDs
 * 2x Resistors (220 or 330 ohms should work just fine)
 * Breadboard
-* Jumper wires
+* Few Jumper wires
+* USB Cable to connect NodeMCU ESP8266 with computer
 
 Connect two LEDs to your ESP8266 as shown in the following schematic diagram – with one LED connected to `GPIO 4` (D2), and another to `GPIO 5` (D1).
 
@@ -212,22 +211,22 @@ Connect two LEDs to your ESP8266 as shown in the following schematic diagram –
 
 ## Testing the Web Server
 
-Now, you can upload the code, and it will work straight away. Don’t forget to check if you have the right board and COM port selected, otherwise, you’ll get an error when trying to upload. Open the Serial Monitor at a baud rate of 115200.
+Upload the code. Don’t forget to check if you have the right board and COM port selected. Open the Serial Monitor at a baud rate of 115200.
 
-### Finding the ESP IP Address
-Press the ESP8266 RESET button, and it will output the ESP IP address on the Serial Monitor
+### Finding the NodeMCU ESP8266 IP Address
+Press the ESP8266 **RESET** button, and it will output the NodeMCU ESP8266 **IP address** on the Serial Monitor.
 Copy that IP address, because you need it to access the webserver.
 
 ![](https://github.com/pranavkhatale/NodeMCU-ESP8266-Web-Server/blob/master/Images%20included%20in%20read.md/7.esp8266-ip-address.png)
 
 ## Accessing the Web Server
-Open your browser, type the ESP IP address, and you’ll see the following page. This page is sent by the ESP8266 when you make a request on the ESP IP address.
+Open browser, type the NodeMCU ESP8266 IP address in URL, and you’ll see the web page. This page is sent by the ESP8266 when we a request on the NodeMCU ESP8266 IP address.
 
 ![](https://github.com/pranavkhatale/NodeMCU-ESP8266-Web-Server/blob/master/Images%20included%20in%20read.md/8.Accessing%20the%20Webserver.png)
 
-If take a look at the serial monitor, you can see what’s going on in the background. The ESP receives an HTTP request from a new client – in this case, your browser.
+If take a look at the serial monitor, we can see what’s going on in the background. The NodeMCU ESP8266 receives an HTTP request from a new client – in this case, in the browser.
 
-You can also see other information about the HTTP request – these fields are called HTTP header fields, and they define the operating parameters of an HTTP transaction.
+We can also see other information about the HTTP request – these fields are called HTTP header fields, and they define the operating parameters of an HTTP transaction.
 
 ![](https://github.com/pranavkhatale/NodeMCU-ESP8266-Web-
 
