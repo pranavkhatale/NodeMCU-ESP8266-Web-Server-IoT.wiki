@@ -228,9 +228,8 @@ If take a look at the serial monitor, we can see what’s going on in the backgr
 
 We can also see other information about the HTTP request – these fields are called HTTP header fields, and they define the operating parameters of an HTTP transaction.
 
-![](https://github.com/pranavkhatale/NodeMCU-ESP8266-Web-
+![](images/9.Finding%20IP%20address%20on%20Serial%20Monitor.jpg)
 
-Server/blob/master/Images%20included%20in%20read.md/9.Finding%20IP%20address%20on%20Serial%20Monitor.jpg)
 
 ## Testing the Web Server
 Let’s test the webserver. Click the button to turn `GPIO 5` ON. The ESP receives a request on the /5/on URL and turns LED 5 ON.
