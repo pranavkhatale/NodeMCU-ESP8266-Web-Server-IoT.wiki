@@ -4,7 +4,7 @@
 
 This part shows you how to create a webserver to control two outputs using the Arduino IDE. You can use this method to create a different webserver to fulfill your needs.
 
-## * Prepare the Arduino IDE
+* ## Prepare the Arduino IDE
 1. Download and [install the Arduino IDE](https://www.arduino.cc/en/Main/Software) on your operating system (some older versions won’t work).
 2. Then, you need to install the ESP8266 add-on for the Arduino IDE. For that, go to **File > Preferences**.
 3. Enter `http://arduino.esp8266.com/stable/package_esp8266com_index.json` into the **“Additional Board Manager URLs”** field as shown in the figure below. Then, click the **“OK”** button.
@@ -12,7 +12,7 @@ This part shows you how to create a webserver to control two outputs using the A
 5. Scroll down, select the ESP8266 board menu and install **“esp8266 by ESP8266 Community”**, as shown in the figure below.
 6. Go to **Tools > Board** and choose your ESP8266 board. Then, re-open your Arduino IDE.
 
-## * Code
+* ## Code
 Open the included code in this repository, _NodeMCU_ESP8266_Web_Server.ino_ in your Arduino IDE, but don’t upload it yet. You need to make some changes to make it work for you.
 
 ```C++
@@ -179,7 +179,7 @@ const char* ssid = "";
 const char* password = "";
 ```
 
-## * Uploading the Sketch
+* ## Uploading the Sketch
 ### Uploading the Sketch to the ESP-12E
 
 If you’re using an ESP-12E NodeMCU Kit, uploading the sketch is very simple since it has a built-in programmer. Plug your board to your computer. Make sure you have the right board and COM port selected.
