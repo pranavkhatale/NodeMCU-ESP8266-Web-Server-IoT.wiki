@@ -195,7 +195,7 @@ Then, click the Upload button in the Arduino IDE and wait a few seconds until yo
 
 ![](https://github.com/pranavkhatale/NodeMCU-ESP8266-Web-Server/blob/master/Images%20included%20in%20read.md/5.Adding%20SSID%20and%20Password.jpg)
 
-*** ## Schematics**
+** ## Schematics**
 To build the circuit for this tutorial you need the following electronic components:
 **Parts required:**
 * NodeMCU ESP8266 12-E
@@ -228,7 +228,7 @@ If take a look at the serial monitor, we can see what’s going on in the backgr
 
 We can also see other information about the HTTP request – these fields are called HTTP header fields, and they define the operating parameters of an HTTP transaction.
 
-![](images/9.Finding%20IP%20address%20on%20Serial%20Monitor.jpg)
+![](https://github.com/pranavkhatale/NodeMCU-ESP8266-Web-Server/blob/master/Images%20included%20in%20read.md/9.Finding%20IP%20address%20on%20Serial%20Monitor.jpg)
 
 
 ## Testing the Web Server
