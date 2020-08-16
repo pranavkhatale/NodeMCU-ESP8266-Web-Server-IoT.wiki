@@ -1,4 +1,5 @@
 # Welcome to the NodeMCU-ESP8266-Web-Server wiki!
+
 ### This project documentation is a step-by-step guide that shows how to build a standalone ESP8266 Web Server that controls two outputs (two LEDs). This ESP8266 NodeMCU Web Server is mobile responsive and it can be accessed with any device with a browser in your local network.
 
 This part shows you how to create a webserver to control two outputs using the Arduino IDE. You can use this method to create a different webserver to fulfill your needs.
@@ -12,8 +13,7 @@ This part shows you how to create a webserver to control two outputs using the A
 6. Go to **Tools > Board** and choose your ESP8266 board. Then, re-open your Arduino IDE.
 
 ## * Code
-Open the included code _NodeMCU_ESP8266_Web_Server.ino_ in your Arduino IDE, but don’t upload it yet. You need to make some changes to make it work for you.
-
+Open the included code in this repository, _NodeMCU_ESP8266_Web_Server.ino_ in your Arduino IDE, but don’t upload it yet. You need to make some changes to make it work for you.
 You need to modify the following two variables with your network credentials so that your ESP8266 can establish a connection with your router.
 Replace _ssid_ and _password_ with your network credentials!
 
@@ -53,3 +53,6 @@ You can also see other information about the HTTP request – these fields are c
 Let’s test the webserver. Click the button to turn `GPIO 5` ON. The ESP receives a request on the /5/on URL and turns LED 5 ON.
 The LED state is also updated on the web page.
 Test GPIO 4 button and check that it works in a similar way.
+
+## How the Code Works
+
