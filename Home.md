@@ -1,4 +1,4 @@
-# Welcome to the NodeMCU-ESP8266-Web-Server wiki!
+# Welcome to the NodeMCU-ESP8266-Web-Server-IoT wiki!
 
 ### This project documentation shows how to build a standalone NodeMCU ESP8266 Web Server that controls two outputs (two LEDs). It is mobile responsive and it can be accessed with any device with a browser in your local network.
 
