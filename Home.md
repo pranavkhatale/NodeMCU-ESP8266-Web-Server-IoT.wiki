@@ -15,7 +15,7 @@ This part shows you how to create a webserver to control two outputs using the A
 ## * Code
 Open the included code in this repository, _NodeMCU_ESP8266_Web_Server.ino_ in your Arduino IDE, but don’t upload it yet. You need to make some changes to make it work for you.
 
-```Arduino
+```C++
 /*********
 "NodeMCU ESP8266 Web Server" by Pranav Khatale (Created on 16 August 2020) 
 *********/
@@ -215,6 +215,3 @@ You can also see other information about the HTTP request – these fields are c
 Let’s test the webserver. Click the button to turn `GPIO 5` ON. The ESP receives a request on the /5/on URL and turns LED 5 ON.
 The LED state is also updated on the web page.
 Test GPIO 4 button and check that it works in a similar way.
-
-## How the Code Works
-
