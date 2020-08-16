@@ -16,10 +16,9 @@ Open the included code _NodeMCU_ESP8266_Web_Server.ino_ in your Arduino IDE, but
 
 You need to modify the following two variables with your network credentials so that your ESP8266 can establish a connection with your router.
 
-`// Replace with your network credentials
-
-const char* ssid = "";
-const char* password = "";`
+`// Replace with your network credentials`
+`const char* ssid = "";`
+`const char* password = "";`
 
 ## * Uploading the Sketch
 ### Uploading the Sketch to the ESP-12E
