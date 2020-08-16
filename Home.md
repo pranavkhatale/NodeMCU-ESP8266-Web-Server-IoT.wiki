@@ -2,7 +2,7 @@
 
 ### This project documentation is a step-by-step guide that shows how to build a standalone ESP8266 Web Server that controls two outputs (two LEDs). This ESP8266 NodeMCU Web Server is mobile responsive and it can be accessed with any device with a browser in your local network.
 
-![](https://drive.google.com/file/d/1yvqgXsEsHaMU_vrMOddLtHCBf6NFe0Yj/view?usp=sharing)
+![](https://github.com/pranavkhatale/NodeMCU-ESP8266-Web-Server/blob/master/Images%20included%20in%20read.md/1.Project%20Image.jpg)
 
 This part shows you how to create a webserver to control two outputs using the Arduino IDE. You can use this method to create a different webserver to fulfill your needs.
 
