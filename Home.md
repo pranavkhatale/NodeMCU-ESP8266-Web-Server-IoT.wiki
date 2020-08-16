@@ -1,15 +1,18 @@
 # Welcome to the NodeMCU-ESP8266-Web-Server wiki!
 
 ### This project documentation is a step-by-step guide that shows how to build a standalone ESP8266 Web Server that controls two outputs (two LEDs). This ESP8266 NodeMCU Web Server is mobile responsive and it can be accessed with any device with a browser in your local network.
-
+![](https://drive.google.com/file/d/1yvqgXsEsHaMU_vrMOddLtHCBf6NFe0Yj/view?usp=sharing)
 This part shows you how to create a webserver to control two outputs using the Arduino IDE. You can use this method to create a different webserver to fulfill your needs.
 
 * ## Prepare the Arduino IDE
 1. Download and [install the Arduino IDE](https://www.arduino.cc/en/Main/Software) on your operating system (some older versions won’t work).
 2. Then, you need to install the ESP8266 add-on for the Arduino IDE. For that, go to **File > Preferences**.
 3. Enter `http://arduino.esp8266.com/stable/package_esp8266com_index.json` into the **“Additional Board Manager URLs”** field as shown in the figure below. Then, click the **“OK”** button.
+![](https://drive.google.com/file/d/12XYayIPR49qeBwwmLFzcXh0PZeNZNF3T/view?usp=sharing)
 4. Go to **Tools > Board > Boards Manager**
+![](https://drive.google.com/file/d/1HD5Jtuz_59dA0sHQ5ogYB1dIrHh6iYpb/view?usp=sharing)
 5. Scroll down, select the ESP8266 board menu and install **“esp8266 by ESP8266 Community”**, as shown in the figure below.
+![](https://drive.google.com/file/d/1797Axgjp6wNjvzg0JqA_LRz_5VJZWCY7/view?usp=sharing)
 6. Go to **Tools > Board** and choose your ESP8266 board. Then, re-open your Arduino IDE.
 
 * ## Code
