@@ -16,36 +16,34 @@ Copy the following code to your Arduino IDE, but don’t upload it yet. You need
 
 `/*********
   NodeMCU ESP8266 Web Server Project by Pranav Khatale.
-  
 *********/
+   // Load Wi-Fi library
+   #include <ESP8266WiFi.h>
 
-// Load Wi-Fi library
-#include <ESP8266WiFi.h>
+   // Replace with your network credentials
+   const char* ssid     = "REPLACE_WITH_YOUR_SSID";
+   const char* password = "REPLACE_WITH_YOUR_PASSWORD";
 
-// Replace with your network credentials
-const char* ssid     = "REPLACE_WITH_YOUR_SSID";
-const char* password = "REPLACE_WITH_YOUR_PASSWORD";
+   // Set webserver port number to 80
+   WiFiServer server(80);
 
-// Set webserver port number to 80
-WiFiServer server(80);
+   // Variable to store the HTTP request
+   String header;
 
-// Variable to store the HTTP request
-String header;
+   // Auxiliar variables to store the current output state
+   String output5State = "off";
+   String output4State = "off";
 
-// Auxiliar variables to store the current output state
-String output5State = "off";
-String output4State = "off";
+   // Assign output variables to GPIO pins
+   const int output5 = 5;
+   const int output4 = 4;
 
-// Assign output variables to GPIO pins
-const int output5 = 5;
-const int output4 = 4;
-
-// Current time
-unsigned long currentTime = millis();
-// Previous time
-unsigned long previousTime = 0; 
-// Define timeout time in milliseconds (example: 2000ms = 2s)
-const long timeoutTime = 2000;
+   // Current time
+   unsigned long currentTime = millis();
+   // Previous time
+   unsigned long previousTime = 0; 
+   // Define timeout time in milliseconds (example: 2000ms = 2s)
+   const long timeoutTime = 2000;
 
 void setup() {
   Serial.begin(115200);
