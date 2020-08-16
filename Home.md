@@ -14,8 +14,9 @@ This part shows you how to create a webserver to control two outputs using the A
 
 ## * Code
 Open the included code in this repository, _NodeMCU_ESP8266_Web_Server.ino_ in your Arduino IDE, but don’t upload it yet. You need to make some changes to make it work for you.
+
 ```/*********
-Pranav Khatale (Created on 16 August 2020) 
+"NodeMCU ESP8266 Web Server" by Pranav Khatale (Created on 16 August 2020) 
 *********/
 
 // Load Wi-Fi library
@@ -168,6 +169,7 @@ void loop(){
     Serial.println("");
   }
 }```
+
 You need to modify the following two variables with your network credentials so that your ESP8266 can establish a connection with your router.
 Replace _ssid_ and _password_ with your network credentials!
 
