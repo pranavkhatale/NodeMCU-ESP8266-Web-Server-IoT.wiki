@@ -240,4 +240,5 @@ The LED state is also updated on the web page.
 
 ![](https://github.com/pranavkhatale/NodeMCU-ESP8266-Web-Server/blob/master/Images%20included%20in%20read.md/11.Testing%20the%20Webserver.jpg)
 
-Test `GPIO 4` button and check that it works in a similar way.
+Test the `GPIO 4` button and check that it works in a similar way.
+Instead of controlling two LEDs, you can control a relay to control practically any electronics/electrical appliances.
