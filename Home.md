@@ -10,11 +10,11 @@ This part shows you how to create a webserver to control two outputs using the A
 1. Download and [install the Arduino IDE](https://www.arduino.cc/en/Main/Software) on your operating system (some older versions won’t work).
 2. Then, you need to install the ESP8266 add-on for the Arduino IDE. For that, go to **File > Preferences**.
 3. Enter `http://arduino.esp8266.com/stable/package_esp8266com_index.json` into the **“Additional Board Manager URLs”** field as shown in the figure below. Then, click the **“OK”** button.
-![](https://drive.google.com/file/d/12XYayIPR49qeBwwmLFzcXh0PZeNZNF3T/view?usp=sharing)
+![](https://github.com/pranavkhatale/NodeMCU-ESP8266-Web-Server/blob/master/Images%20included%20in%20read.md/2.esp8266-arduino-ide-preferences.png)
 4. Go to **Tools > Board > Boards Manager**
-![](https://drive.google.com/file/d/1HD5Jtuz_59dA0sHQ5ogYB1dIrHh6iYpb/view?usp=sharing)
+![](https://github.com/pranavkhatale/NodeMCU-ESP8266-Web-Server/blob/master/Images%20included%20in%20read.md/3.Arduino-IDE-boards-manager.png)
 5. Scroll down, select the ESP8266 board menu and install **“esp8266 by ESP8266 Community”**, as shown in the figure below.
-![](https://drive.google.com/file/d/1797Axgjp6wNjvzg0JqA_LRz_5VJZWCY7/view?usp=sharing)
+![](https://github.com/pranavkhatale/NodeMCU-ESP8266-Web-Server/blob/master/Images%20included%20in%20read.md/4.installing-esp-board.png)
 6. Go to **Tools > Board** and choose your ESP8266 board. Then, re-open your Arduino IDE.
 
 * ## Code
