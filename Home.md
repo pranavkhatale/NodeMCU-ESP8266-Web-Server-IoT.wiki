@@ -21,6 +21,11 @@
 
 **6.** Go to **Tools > Board** and choose your ESP8266 board. Then, re-open your Arduino IDE.
 
+***
+
+**## Code**
+Copy the following code to your Arduino IDE, but don’t upload it yet. You need to make some changes to make it work for you.
+
 ```C++
 /*********
 "NodeMCU ESP8266 Web Server" by Pranav Khatale (Created on 16 August 2020) 
@@ -194,6 +199,7 @@ If you’re using a NodeMCU ESP8266-12E NodeMCU Kit, uploading the sketch is ver
 Then, click the Upload button in the Arduino IDE and wait a few seconds until you see the message “Done uploading.” in the bottom left corner.
 
 ![](https://github.com/pranavkhatale/NodeMCU-ESP8266-Web-Server/blob/master/Images%20included%20in%20read.md/5.Adding%20SSID%20and%20Password.jpg)
+***
 
 ** ## Schematics**
 To build the circuit for this tutorial you need the following electronic components:
@@ -204,6 +210,8 @@ To build the circuit for this tutorial you need the following electronic compone
 * Breadboard
 * Few Jumper wires
 * USB Cable to connect NodeMCU ESP8266 with computer
+
+***
 
 Connect two LEDs to your NodeMCU ESP8266 Board as shown in the following schematic diagram – with one LED connected to `GPIO 4` (D2), and another to `GPIO 5` (D1).
 
