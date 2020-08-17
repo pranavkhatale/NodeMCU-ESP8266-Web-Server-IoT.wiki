@@ -201,7 +201,8 @@ Then, click the Upload button in the Arduino IDE and wait a few seconds until yo
 ![](https://github.com/pranavkhatale/NodeMCU-ESP8266-Web-Server/blob/master/Images%20included%20in%20read.md/5.Adding%20SSID%20and%20Password.jpg)
 ***
 
-** ## Schematics**
+## Schematics
+
 To build the circuit for this tutorial you need the following electronic components:
 **Parts required:**
 * NodeMCU ESP8266 12-E
