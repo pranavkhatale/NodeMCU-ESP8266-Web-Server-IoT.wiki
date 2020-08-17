@@ -23,7 +23,7 @@
 
 ***
 
-**## Code**
+## Code
 Copy the following code to your Arduino IDE, but don’t upload it yet. You need to make some changes to make it work for you.
 
 ```C++
