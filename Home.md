@@ -217,6 +217,7 @@ To build the circuit for this tutorial you need the following electronic compone
 Connect two LEDs to your NodeMCU ESP8266 Board as shown in the following schematic diagram – with one LED connected to `GPIO 4` (D2), and another to `GPIO 5` (D1).
 
 ![](https://github.com/pranavkhatale/NodeMCU-ESP8266-Web-Server/blob/master/Images%20included%20in%20read.md/6.esp8266-web-server-schematics_bb.png)
+![](https://github.com/pranavkhatale/NodeMCU-ESP8266-Web-Server-IoT/blob/master/Images%20included%20in%20read.md/12.schematic.jpg)
 
 ## Testing the NodeMCU ESP8266 Web Server
 
